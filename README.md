@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anant+Agarwal+%F0%9F%91%8B;B.Tech+CSE+Undergraduate;Building+AI+Agents+%F0%9F%A4%96;Grinding+DSA+on+LeetCode+%F0%9F%A7%A9" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anant+Agarwal+%F0%9F%91%8B;B.Tech+CSE+Undergraduate;Building+AI+Agents+%F0%9F%A4%96;Getting+back+to+DSA+%F0%9F%A7%A9" alt="Typing SVG" />
 
 <p>
   <img src="https://img.shields.io/badge/Based%20in-Jaipur-2ea043?style=flat-square&logo=googlemaps&logoColor=white" />
@@ -18,7 +18,7 @@
 
 - 🎓 B.Tech CSE undergraduate
 - 🤖 Currently building **AI agents** with Python, OpenAI API, tool calling and memory
-- 🧠 Solving problems on LeetCode
+- 🧠 Practicing DSA on LeetCode
 - 🌱 Learning: *(add what you're learning)*
 - 💬 Ask me about: *(add topics)*
 
@@ -40,16 +40,22 @@
   <a href="https://github.com/AnantAgarwal2006?tab=stars"><img src="https://img.shields.io/badge/Starred-5-2ea043?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
 </p>
 
+<br>
+
 ## 🧩 LeetCode
 
-I practice DSA regularly on [LeetCode](https://leetcode.com/u/Anant1652006/).
+I'm working on my DSA fundamentals on [LeetCode](https://leetcode.com/u/Anant1652006/). I took a break recently, but I'm getting back to a consistent daily routine. 💪
+
+<br>
 
 ## 🐍 Contribution Snake
 
+<br>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake-dark.svg?v=3" />
+    <img alt="snake" src="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake.svg?v=3" />
   </picture>
 </p>
 
