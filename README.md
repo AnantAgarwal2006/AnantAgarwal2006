@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anant+Agarwal+%F0%9F%91%8B;B.Tech+CSE+Undergraduate;Building+AI+Agents+%F0%9F%A4%96;Exploring+Move+%26+DeFi+%E2%9B%93%EF%B8%8F;Grinding+DSA+on+LeetCode+%F0%9F%A7%A9" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anant+Agarwal+%F0%9F%91%8B;B.Tech+CSE+Undergraduate;Building+AI+Agents+%F0%9F%A4%96;Grinding+DSA+on+LeetCode+%F0%9F%A7%A9" alt="Typing SVG" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=AnantAgarwal2006&style=flat-square&color=2ea043" alt="profile views" />
@@ -28,7 +28,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Move-6f42c1?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
