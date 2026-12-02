@@ -7,8 +7,8 @@
 </p>
 
 <a href="https://leetcode.com/u/Anant1652006/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/anant-agarwal-0496a5303/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:anantagarwal1652006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
@@ -32,11 +32,12 @@
   <!-- add more: C++, Java, JavaScript, React, SQL... -->
 </p>
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnantAgarwal2006&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnantAgarwal2006&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/AnantAgarwal2006?tab=followers"><img src="https://img.shields.io/github/followers/AnantAgarwal2006?style=for-the-badge&logo=github&color=2ea043&labelColor=0d1117" /></a>
+  <a href="https://github.com/AnantAgarwal2006?tab=repositories"><img src="https://img.shields.io/badge/Repositories-13-2ea043?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+  <a href="https://github.com/AnantAgarwal2006?tab=stars"><img src="https://img.shields.io/badge/Starred-5-2ea043?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
 </p>
 
 ## 🧩 LeetCode
