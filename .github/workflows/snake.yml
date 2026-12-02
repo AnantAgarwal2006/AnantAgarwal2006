@@ -14,6 +14,19 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      # Debug: prints how many contributions the token can see.
+      # With SNAKE_TOKEN set correctly this should be ~80+, matching your profile.
+      - name: Check contributions visible to token
+        env:
+          TOKEN: ${{ secrets.SNAKE_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "ERROR: SNAKE_TOKEN secret is missing or empty"; exit 1
+          fi
+          curl -s -H "Authorization: bearer $TOKEN" -X POST \
+            -d '{"query":"query { viewer { login contributionsCollection { contributionCalendar { totalContributions } } } }"}' \
+            https://api.github.com/graphql
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
