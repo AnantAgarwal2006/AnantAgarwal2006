@@ -44,7 +44,7 @@
 
 ## 🧩 LeetCode
 
-I'm working on my DSA fundamentals on [LeetCode](https://leetcode.com/u/Anant1652006/). I took a break recently, but I'm getting back to a consistent daily routine. 💪
+I'm working on my DSA fundamentals on [LeetCode](https://leetcode.com/u/Anant1652006/), one problem at a time. 💪
 
 <br>
 
