@@ -34,6 +34,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN }}
 
 
+
       - name: Push Snake to output branch
 
         uses: crazy-max/ghaction-github-pages@v4
