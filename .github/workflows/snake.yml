@@ -3,42 +3,39 @@ name: Generate Snake
 on:
   schedule:
     - cron: "0 */6 * * *"
+
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
   generate:
-    runs-on: ubuntu-latest
-    steps:
-      # Debug: prints how many contributions the token can see.
-      # With SNAKE_TOKEN set correctly this should be ~80+, matching your profile.
-      - name: Check contributions visible to token
-        env:
-          TOKEN: ${{ secrets.SNAKE_TOKEN }}
-        run: |
-          if [ -z "$TOKEN" ]; then
-            echo "ERROR: SNAKE_TOKEN secret is missing or empty"; exit 1
-          fi
-          curl -s -H "Authorization: bearer $TOKEN" -X POST \
-            -d '{"query":"query { viewer { login contributionsCollection { contributionCalendar { totalContributions } } } }"}' \
-            https://api.github.com/graphql
 
-      - uses: Platane/snk/svg-only@v3
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Generate GitHub Snake
+        uses: Platane/snk/svg-only@v3
+
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: AnantAgarwal2006
+
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
         env:
           GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN }}
 
-      - uses: crazy-max/ghaction-github-pages@v4
+
+      - name: Deploy Snake to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+
         with:
           target_branch: output
           build_dir: dist
+
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
