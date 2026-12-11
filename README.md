@@ -132,35 +132,6 @@ Currently improving my Data Structures & Algorithms skills through consistent pr
 <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-
----
-
-# 🐍 Contribution Snake
-
-
-<p align="center">
-
-<picture>
-
-<source 
-media="(prefers-color-scheme: dark)"
-srcset="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake-dark.svg?v=1">
-
-
-<source 
-media="(prefers-color-scheme: light)"
-srcset="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake.svg?v=1">
-
-
-<img 
-alt="github contribution snake"
-src="https://raw.githubusercontent.com/AnantAgarwal2006/AnantAgarwal2006/output/github-snake.svg?v=1">
-
-</picture>
-
-</p>
-
-
 ---
 
 <div align="center">
