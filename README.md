@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anant+Agarwal+%F0%9F%91%8B;B.Tech+CSE+Undergraduate;Building+AI+Agents+%F0%9F%A4%96;Solving+DSA+Problems+%F0%9F%A7%A9" alt="Typing SVG" />
 
 <p>
-  <img src="https://img.shields.io/badge/Based%20in-Jaipur-2ea043?style=flat-square&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Based%20in-Jaipur-2ea043?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
 <a href="https://leetcode.com/u/Anant1652006/">
@@ -33,6 +33,7 @@
   - Retrieval Augmented Generation (RAG)
   - Backend Development
   - System Design Fundamentals
+
 - 💬 Interested in:
   - Artificial Intelligence
   - Software Development
@@ -45,9 +46,9 @@
 
 ## 🤖 AI Agent with Tool Calling & RAG
 
-An AI-powered command-line assistant built with Python.
+An AI-powered command-line assistant built with Python that demonstrates modern AI Agent architecture.
 
-Features:
+### Features:
 
 - LLM integration using OpenAI-compatible APIs
 - Function / Tool Calling
