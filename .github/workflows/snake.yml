@@ -6,10 +6,6 @@ on:
 
   workflow_dispatch:
 
-  push:
-    branches:
-      - main
-
 
 permissions:
   contents: write
@@ -22,35 +18,11 @@ jobs:
 
     steps:
 
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-
-      - name: Verify GitHub token access
-        env:
-          TOKEN: ${{ secrets.SNAKE_TOKEN }}
-
-        run: |
-          if [ -z "$TOKEN" ]; then
-            echo "ERROR: SNAKE_TOKEN is missing"
-            exit 1
-          fi
-
-          echo "Checking GitHub contribution access..."
-
-          curl -s \
-          -H "Authorization: bearer $TOKEN" \
-          -X POST \
-          -d '{"query":"query { viewer { login contributionsCollection { contributionCalendar { totalContributions } } } }"}' \
-          https://api.github.com/graphql
-
-
-      - name: Generate contribution snake
+      - name: Generate GitHub Snake
 
         uses: Platane/snk/svg-only@v3
 
         with:
-
           github_user_name: AnantAgarwal2006
 
           outputs: |
@@ -59,22 +31,17 @@ jobs:
 
 
         env:
-
           GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN }}
 
 
-
-      - name: Publish snake to output branch
+      - name: Push Snake to output branch
 
         uses: crazy-max/ghaction-github-pages@v4
 
         with:
-
-          target_branch: output
-
           build_dir: dist
+          target_branch: output
 
 
         env:
-
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
